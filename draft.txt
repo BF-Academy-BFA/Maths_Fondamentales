@@ -23,14 +23,14 @@ C3
 ¬p ∨ q
 p     q     ¬p       ¬p ∨ q
 V     V      F        V
-V     F      F        V
+V     F      F        F
 F     V      V        V
 F     F      V        F
 
 C4
 p     q      r        p ∧ q        (p ∧ q) ∨ r
 V     V      V        V             V
-V     V      F        V             F*
+V     V      F        V             V
 V     F      V        F             V
 V     F      F        F             F*
 F     F      F        F             F*
@@ -49,7 +49,7 @@ F     V     V     F
 C6
 majeur : m, banni: b, temp_haut : t, pression_basse = p, maintenance_active : a
 a) m ^ ¬b, 
-b) (t ∨ p) ∨ ¬a
+b) (t ∨ p) ^ ¬a
 
 C7
 False
@@ -64,7 +64,51 @@ C9
 
 
 
+Evaluation 1
+Q1
+p     q      ¬p     p ∧ q     p ∨ q
+V     V       F      V         V
+V     F       F      F         V
+F     V       V      F         V
+F     F       V      F         F
 
+Q2
+a) Oui, vrai
+b) non, c'est une question
+c) non,on connaitpaslavaleur de x
+d) oui, faux
+e) non, rmerciement
+
+Q3
+5 > 2 : vrai vs 5 ≤ 2 : faux
+4 ≤ 4 : vrai vs 4 > 4 : faux
+6 = 7 : faux vs 6 != 7 : vrai
+
+Q4
+p     q      r       ¬q         p ∨ ¬q         (p ∨ ¬q) ∧ r
+VVVFVV
+VVFFVF
+VFVVVV
+VFFVVF
+FFFVVF
+FFVVVV
+FVFFFF
+FVVFFF
+
+Q5
+propriétaire : p, éditeu : e, verrouillé : v
+p ∨ (e ^ ¬v)
+b) F
+
+Q6
+print(a == c and not b < 5) : False
+print(not (a < b) or b == c): False
+print((a > 5 or b > 5) and c == a) : True
+
+Q7
+The "or" in everyday language just let you make one choice
+never the both but with the "or" use in logic you can make 
+choose the two options if the both is true
 
 
 
