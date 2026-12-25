@@ -1,1 +1,71 @@
 C5
+
+
+Exo de consolidation
+C1
+Ouvre la fenêtre.: non, c'est un ordre
+2 > 7 : proposition fausse
+Le Togo est situé en Afrique de l'Ouest. : Proposition vrai
+y² = 16 : non, y doit etre connu
+
+C2
+3 < 1 vs 3 ≥ 1
+x ≥ 5 vs x < 5
+a = b vs a != b
+
+demo
+a > b !negation a < b
+
+a = b = 3
+a = 3, b = 3
+
+C3
+¬p ∨ q
+p     q     ¬p       ¬p ∨ q
+V     V      F        V
+V     F      F        V
+F     V      V        V
+F     F      V        F
+
+C4
+p     q      r        p ∧ q        (p ∧ q) ∨ r
+V     V      V        V             V
+V     V      F        V             F*
+V     F      V        F             V
+V     F      F        F             F*
+F     F      F        F             F*
+F     F      V        F             V
+F     V      F        F             F*
+F     V      V        F             V
+
+C5
+connecté : c, abonnement : a, administrateur : d
+c ^ (a ∨ d)
+
+c     a     d     c ^ (a ∨ d)
+V     F     V     V
+F     V     V     F
+
+C6
+majeur : m, banni: b, temp_haut : t, pression_basse = p, maintenance_active : a
+a) m ^ ¬b, 
+b) (t ∨ p) ∨ ¬a
+
+C7
+False
+True
+True
+
+C8
+close the door is imperative sentence
+
+C9
+
+
+
+
+
+
+
+
+
